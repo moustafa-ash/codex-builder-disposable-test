@@ -1,2 +1,2 @@
 def valid_title(value):
-    return bool(value)
+    return isinstance(value, str) and bool(value)
